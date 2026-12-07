@@ -7,8 +7,7 @@ close all;
 programFolder = fileparts(mfilename('fullpath'));
 addpath(programFolder, '-begin');
 
-modelInput.folder = fullfile(programFolder, '..', '..', 'CRUST1.0');
-
+modelInput.folder = fullfile(programFolder, '..', 'Data');
 modelInput.boundaryFiles = [];
 modelInput.densityFiles  = [];
 modelInput.boundaryType = 'height'; 
