@@ -1,5 +1,5 @@
 function [gravityPotential,gravityDisturbance,gravityGradient] = synthesis_slice(Cnm,Snm,grid,settings)
-%sherical synthesis
+%spherical synthesis
 R = settings.referenceRadiusM;
 rp = R+settings.observationHeightKm*1000;
 GM = settings.GM;
